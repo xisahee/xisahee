@@ -1,0 +1,6 @@
+{
+  "name": "TraceX",
+  "description": "TraceX Secure Terminal - Real-time device tracking, endpoint telemetry, geo-fencing, backup recovery, auto-replies, and threat detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
